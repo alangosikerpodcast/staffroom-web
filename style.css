@@ -491,3 +491,4 @@ select{font:inherit;font-weight:550;min-height:36px;border:1px solid var(--bd);b
 /* the way from the chat to the website, on the corner of the panel */
 .fr-p>.bk.wb_{position:absolute;top:18px;right:16px;margin:0;z-index:2;padding:0 7px 0 12px;gap:2px;text-decoration:none;width:max-content}.wb_ b{font-weight:600}.wb_ span{display:none}.fr-p>.bk.wb_::after{inset:-6px}@media(max-width:640px){.fr-p>.bk.wb_{top:14.5px}.wb_ span{display:inline}.wb_ b{display:none}.fr-p:has(>.wb_)>.fr-o{margin-top:34px}}
 .hold_ form>p:last-child{text-align:center}
+.alw_{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--t3);width:100%;text-wrap:balance}@media(max-width:480px){.alw_{text-align:center}}
