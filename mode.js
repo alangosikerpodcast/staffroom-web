@@ -1,5 +1,5 @@
 // How each thing an agent does goes out: on its own, or on a card that waits for a yes. The same rules on the server and on every screen.
-export const ACT = { write: 'Write to someone new', follow: 'Follow up', reply: 'Answer', meeting: 'Book a meeting', publish: 'Publish', result: 'Pass on what it finds', change: 'Change data in your apps' }, OUT = ['write', 'follow', 'reply', 'meeting', 'publish'], NEED = 10;
+export const ACT = { write: 'Contact new people', follow: 'Follow up', reply: 'Answer', meeting: 'Book a meeting', publish: 'Publish', result: 'Report findings', change: 'Change data in your apps' }, OUT = ['write', 'follow', 'reply', 'meeting', 'publish'], NEED = 10;
 const DO = { sales: ['write', 'follow', 'reply', 'meeting'], recruiting: ['write', 'follow', 'reply', 'meeting'], talent: ['write', 'follow', 'reply', 'meeting'], marketing: ['publish', 'reply'], support: ['reply'], collections: ['write', 'follow', 'reply'], delivery: ['write', 'reply'], stock: ['write', 'reply'], admin: ['write', 'reply'], operations: [], research: ['result'] };
 export const does = (a, sys) => { const T = a.life?.trade || [a.role], L = Object.keys(ACT).filter(k => T.some(t => (DO[t] || []).includes(k))); return sys ? [...L, 'change'] : L; };
 // who decides: what they chose for it, then what it earned, then the way the whole team started

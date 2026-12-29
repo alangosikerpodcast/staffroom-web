@@ -1,6 +1,6 @@
 // All the work, area by area: what is found out, done, moved and checked, and in whose hands each thing is.
 import { e, plural } from './parts.js';
-const STEP = [['find', 'Finds out'], ['do', 'Does it'], ['move', 'Keeps it moving'], ['check', 'Checks it']], slug = (a, b) => a === b;
+const STEP = [['find', 'Research'], ['do', 'Execution'], ['move', 'Follow-up'], ['check', 'Quality control']], slug = (a, b) => a === b;
 export const taskSum = (p, A) => { const T = p.tasks || [], own = t => A.find(a => (a.life?.takes || []).includes(t.n)); return { T, own, n: T.filter(own).length }; };
 export function work(p, A, fa, sel, attr = 'data-d="wk"') { const { T, own } = taskSum(p, A); if (!T.length) return ''; const R = (p.audit?.areas || []).filter(x => T.some(t => t.area === x.k)), x = R.find(z => z.k === sel) || R[0], H = p.hires || [];
   const hand = t => { const g = own(t); if (g) return `<button type="button" class="wk-w" data-d="row" data-k="${e(g.kind)}">${fa(g, 28)}<span>${e(g.name)}</span></button>`; const h = H.some(z => z.fills && (z.fills === t.n || (t.can === 'person' && z.fills === t.job))); return `<span class="wk-w p"><i>${e((t.who || p.map?.center || 'You')[0])}</i><span>${e(t.who || (h ? 'A new person' : p.map?.center || 'You'))}</span></span>`; };
