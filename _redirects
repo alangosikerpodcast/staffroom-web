@@ -1,0 +1,9 @@
+/mcp https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/mcp 200
+/.well-known/oauth-protected-resource https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/.well-known/oauth-protected-resource 200
+/.well-known/oauth-protected-resource/* https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/.well-known/oauth-protected-resource/:splat 200
+/.well-known/oauth-authorization-server https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/.well-known/oauth-authorization-server 200
+/.well-known/oauth-authorization-server/* https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/.well-known/oauth-authorization-server/:splat 200
+/.well-known/openid-configuration https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/.well-known/openid-configuration 200
+/oauth/* https://geaxayhdsnacqkdbfevo.supabase.co/functions/v1/staffroom/oauth/:splat 200
+/connect /app.html 200
+/app /app.html 200
