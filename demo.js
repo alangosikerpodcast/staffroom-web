@@ -347,7 +347,8 @@ ${Se&&`
 `}${d.ready&&!d.school?ks(r,$,await n.acts(e.id),f):""}
 ${St}${g}${_a(r)}`)}if(t==="start_over")return gl(r,a,n,{T:l,bad:u,social:o,next:async()=>{let f=await n.company(e.id);return`${Ei(f)}
 ${p(f)||""}`}});if(Qr.some(f=>f.name===t))return gu(r,t,a,n,l,u,h);if(lr.some(f=>f.name===t))return c.reviewed?qd(r,t,a,n,l,u):u(p(r));if(vr.some(f=>f.name===t))return ic(r,t,a,n,l,u);if(Or.some(f=>f.name===t))return d.ready&&!d.school?$c(r,t,a,n,l,u,i):u(p(r));if(Rr.some(f=>f.name===t))return t==="save_system"||d.ready&&!d.school?zc(r,t,a,n,l,u,i):u(p(r));if(qi.some(f=>f.name===t))return c.reviewed?ql(r,t,a,n,l,u,async f=>l(`${f}
-${p(await n.company(e.id))||""}`)):u(p(r));if(Vr.some(f=>f.name===t)){if(!d.ready)return u(p(r));let f=N(a.agent,80);return ou(r,t,a,n,l,u,f?(await n.agents(e.id)).find($=>ya($,f)):null,i)}if(t==="agent_brief"){if(!d.ready)return u(p(r));let f=(await n.agents(e.id)).find(k=>ya(k,a.agent));if(!f)return u("This company does not have that agent.");let $=w.find(k=>k.id===f.goal),_=(await n.acts(e.id)).filter(k=>k.agent===f.kind).slice(0,12);return l(`${Jt(r)}${Lt(r,k=>We(r,k))}${jd(r,f,Io(c)+`
+${p(await n.company(e.id))||""}`)):u(p(r));if(Vr.some(f=>f.name===t)){if(!d.ready)return u(p(r));let f=N(a.agent,80);return ou(r,t,a,n,l,u,f?(await n.agents(e.id)).find($=>ya($,f)):null,i)}if(t==="agent_brief"){if(!d.ready)return u(p(r));let f=(await n.agents(e.id)).find(k=>ya(k,a.agent));if(!f)return u("This company does not have that agent.");let $=w.find(k=>k.id===f.goal),_=(await n.acts(e.id)).filter(k=>k.agent===f.kind).slice(0,12);return l(`${f.running?"":`${f.name.toUpperCase()} IS PAUSED by the user, so it does no work until they turn it on. Say it if they ask for work from it.
+`}${Jt(r)}${Lt(r,k=>We(r,k))}${jd(r,f,Io(c)+`
 `+Bs(c),$&&oh({goals:[$]}),_.map(k=>k.kind==="in"?`- ${k.who||k.contact} said: ${N(k.body,160)}`:`- ${k.kind}: ${k.title||""}${k.who?`, to ${k.who}`:""} (${k.state})`).join(`
 `))}
 ${_o(f)}${i?"":`
