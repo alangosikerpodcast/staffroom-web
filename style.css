@@ -488,3 +488,6 @@ select{font:inherit;font-weight:550;min-height:36px;border:1px solid var(--bd);b
 /* what hangs from a card breathes the same everywhere */
 .lt+.cg,.lt+form,.fr-b article+.cg,.fr-b article+form{margin-top:14px}.gw-r .pn-l>i::after{display:none}.fr-b>.d-n:last-child{padding-bottom:8px}.fr-f>.b.lk{padding-inline:10px}.fr-f>.b.lk:first-child{margin-left:-10px}@media(max-width:640px){.fr-f{justify-content:center}.fr-f>.b.lk:first-child{margin-left:0}}
 .fr-b .d-l .d-r,.fr-b .d-l .d-a{margin:0;width:auto;padding-inline:10px}.fr-b .d-l .d-v{margin-inline:10px}.pl-c .bg_{margin-block:14px 12px}
+/* the way from the chat to the website, on the corner of the panel */
+.fr-p>.bk.wb_{position:absolute;top:18px;right:16px;margin:0;z-index:2;padding:0 7px 0 12px;gap:2px;text-decoration:none;width:max-content}.wb_ b{font-weight:600}.wb_ span{display:none}.fr-p>.bk.wb_::after{inset:-6px}@media(max-width:640px){.fr-p>.bk.wb_{top:14.5px}.wb_ span{display:inline}.wb_ b{display:none}.fr-p:has(>.wb_)>.fr-o{margin-top:34px}}
+.hold_ form>p:last-child{text-align:center}
