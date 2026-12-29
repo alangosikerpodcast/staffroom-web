@@ -1,6 +1,7 @@
 // Home: what only you can decide, how far each goal is, what the team did and what comes next. All from what really happened.
 import { e, when, clock, plural, amt, amt_, aim, bar, date, cap1, is, arrived } from './parts.js'; import { duePosts } from './reach.js'; import { art } from './art.js'; import { logo } from './draw.js'; import { picture } from './look.js';
 const DAY = 864e5, HR = { 1: [[9, 7]], 2: [[9, 7], [15, 7]], 3: [[9, 7], [12, 37], [16, 37]] }, ppl = n => plural(n, 'person').replace('persons', 'people'), few = t => t.replace(/, ([^,]*)$/, ' and $1');
+export const runsAt = n => HR[n] || HR[2];
 export const nextRun = n => { const now = new Date(); for (let d = 0; d < 5; d++) for (const [h, m] of HR[n] || HR[2]) { const t = new Date(now); t.setDate(t.getDate() + d); t.setHours(h, m, 0, 0); if (t > now && t.getDay() % 6) return { t, l: `${d === 0 ? '' : d === 1 ? 'tomorrow ' : new Intl.DateTimeFormat('en', { weekday: 'long' }).format(t) + ' '}at ${clock(t)}` }; } };
 export function home(x, k) { let sel = null; const S = x.S, P = () => S.company.plan, { talks, mine, wait, asks, fresh, needs, hire, app, act, ask1 } = k, chev = '<svg class="ch" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.500 4.500 5.500 5.500-5.500 5.500"/></svg>';
   const next = () => nextRun(P().auto?.runs || 2), people = n => `<span class="h-3">${[0, 1, 2].slice(0, n).map(i => x.person(i, 40)).join('')}</span>`;
