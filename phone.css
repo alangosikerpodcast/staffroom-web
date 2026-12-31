@@ -32,3 +32,4 @@ h2{font-size:31px;line-height:1.08}h1{font-size:clamp(38px,10.9vw,46px);line-hei
 footer{padding:36px 20px calc(32px + env(safe-area-inset-bottom));gap:26px}footer p{margin-top:8px}footer nav{width:100%;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px}footer nav div{gap:0}footer nav a{display:flex;align-items:center;min-height:40px}
 .js .r{transform:translateY(18px);transition-duration:.55s,.65s;transition-delay:0s!important}
 @media(max-width:350px){.ais ul{gap:8px}.ais img{width:22px;height:22px}.hc .ps .p,.end .ps .p{font-size:15.5px}}
+.hc .by{margin:0 0 10px;font-size:18px}
