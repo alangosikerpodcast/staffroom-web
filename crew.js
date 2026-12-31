@@ -1,6 +1,6 @@
 // The week of the whole company in one drawing: by area, by person or by client. Only the subject, never what people write.
 import { e, plural, face, when } from './parts.js';
-const HUE = [['#E6DEFB', '#3A1C9E'], ['#E6E4F4', '#3A3658'], ['#F2E8FA', '#6B3796'], ['#E1E7FA', '#33479A'], ['#DCD2F9', '#34168F'], ['#EFEDF6', '#55516E'], ['#EADFF8', '#57309A'], ['#DDE1F3', '#3B4478']], ST = { moving: 'In progress', waiting: 'On hold', done: 'Done', next: 'Coming' };
+const HUE = [['#ECEAF5', '#2A1A78'], ['#4D1BE5', '#FFFFFF'], ['#15122B', '#FFFFFF'], ['#DCD6F2', '#2A1A78'], ['#EFEBF7', '#5B536B'], ['#ECEAF5', '#4D1BE5'], ['#2A1A78', '#FFFFFF'], ['#DCD6F2', '#15122B']], ST = { moving: 'In progress', waiting: 'On hold', done: 'Done', next: 'Coming' };
 const g_ = d => `<svg viewBox="0 0 20 20" aria-hidden="true">${d}</svg>`, yes = g_('<path d="m4.500 10.500 3.500 3.500 7.500-8"/>'), no = g_('<path d="m5.500 5.500 9 9m0-9-9 9"/>'), lock = g_('<rect x="4.500" y="9" width="11" height="7.500" rx="2"/><path d="M7 9V6.800a3 3 0 0 1 6 0V9"/>'), to = g_('<path d="M4 10h12m-4.500-4.500L16 10l-4.500 4.500"/>');
 const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`, short = d => `${new Intl.DateTimeFormat('en', { weekday: 'short' }).format(d)} ${d.getDate()}`, long = d => new Intl.DateTimeFormat('en', { weekday: 'long' }).format(new Date(d + 'T12:00:00'));
 // “Clínica Sur” and “Clínica Sur Belgrano” are the same client until someone says no

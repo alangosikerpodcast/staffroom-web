@@ -1,6 +1,6 @@
 // Every client in one file: who spoke with them, what they said, what they owe and what comes next. All from what really happened.
 import { e, day, clock, date, amt, plural, safe } from './parts.js'; import { talks, co, app } from './board.js'; import { logo } from './draw.js'; import { same, flat as flat_ } from './crew.js';
-const flat = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(), G = [['', 'All'], ['yours', 'Talking'], ['call', 'Call booked'], ['quiet', 'No reply yet'], ['out', 'Closed']], HUE = ['#ECE6FC,#4A2DB0', '#E6E4F4,#3A3658', '#F2E8FA,#6B3796', '#E4E9FB,#33479A', '#E0D7FA,#3A1C9E', '#F1EFF7,#55516E'];
+const flat = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(), G = [['', 'All'], ['yours', 'Talking'], ['call', 'Call booked'], ['quiet', 'No reply yet'], ['out', 'Closed']], HUE = ['#ECEAF5,#2A1A78', '#EFEBF7,#5B536B', '#DCD6F2,#2A1A78', '#4D1BE5,#FFFFFF', '#15122B,#FFFFFF', '#ECEAF5,#4D1BE5'];
 const LINE = { contacted: 'No reply yet', answered: 'Talking', interested: 'Interested', meeting: 'Call booked', won: 'Client', lost: 'Not interested now', stop: 'Opted out', bounced: 'Invalid address' }, TONE = { meeting: 'v', interested: 'g', won: 'g', stop: 'w', bounced: 'w' }, ago = t => (Date.now() - new Date(t)) / 864e5;
 const LG = { g: 'No issues', w: 'Needs review' };
 export const clientsOf = x => { let filter = '', q = ''; const S = () => x.S();
