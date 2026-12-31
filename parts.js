@@ -18,7 +18,7 @@ export const aim = g => g.target < (g.start ?? g.now ?? 0) ? 'down to ' + amt_(g
 export const bar = g => `<div class="pg" role="img" aria-label="${far(g)} percent of the way"><i style="width:${far(g)}%"></i></div>`;
 // each kind of work has a face, rendered in 3D. Two agents of the same kind wear different colours
 const HU = { sales: [0, 14, -9, 24, -14, 7] };
-export const face = (k, z = 40, n = 0, hue = null) => `<img class="fc" data-l="${k}" style="--hu:${(HU[k] || HU.sales)[(hue ?? n) % 6]}deg" src="${(globalThis.FACES || {})[k] || `img/a_${k}.webp?3`}" alt="" width="${z}" height="${z}">`;
+export const face = (k, z = 40, n = 0, hue = null) => `<img class="fc" data-l="${k}" style="--hu:${(HU[k] || HU.sales)[(hue ?? n) % 6]}deg" src="${(globalThis.FACES || {})[k] || `img/a_${k}.webp?4`}" alt="" width="${z}" height="${z}">`;
 export const faces = L => (a, z) => face(a.role, z, Math.max(0, L.filter(x => x.role === a.role).findIndex(x => x.kind === a.kind)), a.life?.make?.hue);
 export function parts(get, cg, mate = () => '', ext = null) { const S = new Proxy({}, { get: (_, k) => get()[k] }), ag = k => S.agents.find(a => a.kind === k) || { kind: k, name: cap1(k), role: 'operations' }, fa = (k, z) => { const a = typeof k === 'string' ? ag(k) : k; return faces(S.agents)(a, z); };
 // a finished job reads like the letter it is
