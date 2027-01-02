@@ -31,3 +31,4 @@ footer{background:#120F22;color:#fff;padding:64px var(--x) 56px;display:flex;jus
 
 /* white: a hairline and a soft shade hold each piece */
 .stage,.ppl{box-shadow:0 0 0 1px #EFEBFA}.jb{box-shadow:0 0 0 1px #EFEBFA,0 24px 50px -36px rgba(77,27,229,.4)}.hero .w{box-shadow:0 0 0 1px #E2DBF5}.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:#EFEBFA}
+@supports(-webkit-touch-callout:none){h1,h2,.say p{text-wrap:wrap!important}}
